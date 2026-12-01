@@ -66,3 +66,7 @@ If a workstream is blocked, examine another independent approved slice or perfor
 - Other owners: map authority and dependency overlaps incrementally; report frozen baselines accurately; no forced rewrite.
 
 This plan evolves through evidence. Changes in direction belong in a scoped ADR or owner roadmap, with the reasons and rejected alternatives retained.
+
+## Platform release track
+
+The [Platform interoperability and release program](PLATFORM-RELEASE-PROGRAM.md) defines the operator-approved Plugin/Extension release milestones, common gateway and contract direction, owner assignments and agent continuation procedure. It supplements this modular program; live status and implementation evidence remain in owner repositories and coordination issue #2.
