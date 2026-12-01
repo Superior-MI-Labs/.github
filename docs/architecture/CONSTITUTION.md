@@ -50,4 +50,5 @@ Review architecture periodically, including decisions not to build, negative res
 
 - [ADR 001: platform capabilities](ADR-001-platform-capabilities.md) governs current access modes, identity, authorization, capability projections and synchronization; its implementation-specific decisions can evolve without replacing this constitution.
 - [First self-description and federation pilot](ECOSYSTEM-DISCOVERY-PILOT.md) is an experimental design, not a runtime contract.
+- [Modular ecosystem evolution program](MODULAR-EVOLUTION.md) defines incremental ownership review, qualification and continuation.
 - [Builder R1](https://github.com/Superior-MI-Labs/Superior-MI-Builder/blob/ed20f2f485529bb13f0e0c6a68ba03507bca33ef/README.md), [AIR](https://github.com/Superior-MI-Labs/AIR/blob/d056caa77ad87e62e1e7420a9067e6090ca1f74e/README.md) and [Inference Fabric](https://github.com/Superior-MI-Labs/inference-fabric/blob/929660b8cb7587511339f04328d6a83096e94d8f/README.md) are existing engineering foundations, not proposed replacement systems.
