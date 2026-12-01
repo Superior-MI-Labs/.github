@@ -2,6 +2,8 @@
 
 Status: proposed design for cross-project review; product direction approved by the operator, implementation and individual API contracts not yet qualified. 2026-11-30.
 
+The [Architectural Constitution](CONSTITUTION.md) establishes the enduring ecosystem principles. This ADR remains the implementation-specific platform design. The [first discovery pilot](ECOSYSTEM-DISCOVERY-PILOT.md) develops shared references through real integrations rather than a new universal runtime.
+
 ## Goals and non-goals
 
 One Superior MI account, independently useful products, optional AI and optional local integration. An account holder can use the AI plugin with cloud-backed application capabilities without installing the Browser Extension. The extension adds access to live, locally authorized resources and local AI providers; it is not a prerequisite for cloud access. Normal browser onboarding installs only the main extension. The separate Gateway Companion is a developer fixture, not a product requirement. The optional Linux native host remains a separate OS-level dependency only for computer-level functions.
