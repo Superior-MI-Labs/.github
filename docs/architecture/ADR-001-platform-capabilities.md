@@ -30,6 +30,7 @@ ChatGPT MCP / future AI adapters       Superior MI Hub / application UIs
                                                        locally authorized app/provider/native
 ```
 
+- [Superior MI Platform](https://github.com/Superior-MI-Labs/Superior-MI-Platform): shared security and gateway implementation owner, including reviewed delegated-grant lifecycle and provider-neutral contracts. WorkOS and application/local authorities remain separate. Hub manages owner projections; no parallel grant store or new token issuer. During extraction the current plugin stays authoritative until exact consumer migration and removal of obsolete code. Repository ownership does not require new hosting.
 - WorkOS: identity and OAuth consent/token lifecycle. Stable internal account mapping is derived from verified issuer and subject, including explicit verification of cross-client/pairwise subject mapping. No email-based joins. Authentication alone confers no product or device access.
 - Existing Superior-MI-Web Hub: signup/signin, account settings, installation and integration visibility, account-wide revocation UI, user-owned workspace references. Its SiteRegistry remains the authority for public website structure, not domain data or grants. Static Pages remains public and anonymous.
 - Application: canonical resource IDs, types, state, revision, permissions, command semantics, validation, event provenance, retention/deletion. Each application owns its existing resolver/editor/rules engine. A hosting service may host several app APIs in one deployment initially but must maintain domain boundaries.
@@ -135,3 +136,7 @@ Hub: Google login, two independent browser profiles and controlled single-sessio
 - [Worlds AI boundary](https://github.com/Superior-MI-Labs/Atlas-Worlds/blob/2719ceaf984d2ade5266831a7a6961255d8cc16b/docs/AI-INTEGRATION.md).
 - [Tabletop local-first baseline](https://github.com/Superior-MI-Labs/Interactive-Tabletop/blob/37b5904c8a3591981368660b3606283440875db1/README.md).
 - [Studio source authoring contract](https://github.com/Superior-MI-Labs/Superior-MI-Studio/blob/dbbfee2b5e725bea099a81ba7516ac6fd63a3f29/docs/V252-FUNCTION-CALL-AUTHORING-CONTRACT.md).
+
+## Platform ownership refinement (operator-approved direction, 2026-12-07)
+
+The new Platform repository implements shared infrastructure incrementally. See its [identity and security design](https://github.com/Superior-MI-Labs/Superior-MI-Platform/blob/main/docs/IDENTITY-SECURITY.md) and [migration gates](https://github.com/Superior-MI-Labs/Superior-MI-Platform/blob/main/docs/MIGRATION.md). The managed WorkOS normalization decision above remains authoritative; do not introduce account tables or subject mapping without evidence. Independent OAuth authorization, application-owned permissions, platform-level delegation expiry/revocation, and device/local grant lifecycle are distinct. Explicitly qualify provider consent granularity before durable schema or API design. No new service, production change or broader grant implied.
