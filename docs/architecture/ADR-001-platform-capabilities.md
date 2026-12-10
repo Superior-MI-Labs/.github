@@ -10,6 +10,10 @@ One Superior MI account, independently useful products, optional AI and optional
 
 A shared platform is not a shared application runtime or universal domain database. Do not create a new repository/service for each abstraction. No arbitrary tool executor, universal CRUD, automatic local data upload, universal cross-device writable replica, centralized copy of application state, or requirement to migrate local-only projects to the cloud.
 
+## Independent product access (binding release requirement)
+
+Ordinary account creation, sign-in, account recovery, settings and authorized web application operations must work in a supported unmodified browser without the extension, AI plugin, ChatGPT account or native host. Each application may offer public or offline functionality without sign-in according to its owner policy. WorkOS is the shared identity provider; application-owned server authorization remains authoritative for account/cloud operations. Optional integrations independently authenticate and obtain scoped consent and grants; removing them must not remove the account, revoke unrelated sessions, or disable ordinary web/cloud functionality. Features intrinsically requiring live local device access may require the appropriate explicitly installed local adapter; state that dependency clearly, do not make it a prerequisite for unrelated features. AI adapters are interchangeable projections, not the authentication service or a required backend.
+
 ## Ownership and topology
 
 ```text
