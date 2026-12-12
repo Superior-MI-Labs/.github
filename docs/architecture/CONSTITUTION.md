@@ -21,6 +21,18 @@ We do not assume that today's software categories, models, operating systems, in
 9. **Verifiable improvement.** Prefer small falsifiable experiments, exact revisions, regression/negative tests, bounded simulation, observable outcomes, explicit receipts and recovery. Preserve failures and uncertainty. Separate proposal, validation and authorized commit. Never allow self-improvement to bypass independent policy, budget, deployment or safety controls.
 10. **Simplicity and stewardship.** Complexity must earn its place through demonstrated needs. Consolidate duplication, remove obsolete systems, measure performance, preserve compatibility or explicitly migrate it, and consider ongoing maintenance and resource costs. Avoid tying architecture to any one provider.
 
+## Product trust and professional stewardship
+
+Operator-approved direction, 2026-12-12 UTC. Security before convenience; reliability before expansion; privacy before unnecessary collection; interoperability without surrendering control; simplicity without sacrificing capability; evidence before claims. Treat public trust as an engineering outcome, not a marketing claim.
+
+- Make important account, connection, permission, recovery and failure states intelligible to ordinary users. Secure defaults, accessible controls, truthful unavailable/unknown states and scoped revocation are product requirements. No production controls that promise unqualified operations. Do not expose internal credentials, grants, security administration or domain data through a convenience projection.
+- Keep Hub as the account/service management experience, Nexus as an interactive resource workspace, specialized applications as their domain owners, and Platform as the shared contract/security foundation. Common design language is not a common domain database or forced UI framework. Reuse stable components only where actual consumers demonstrate need.
+- Separate private identity and authentication from optional product display identity and preferences. Default profile visibility to private. Introduce cross-product profile ownership only with demonstrated consumption, access, lifecycle and moderation requirements; never infer ownership from names, handles, avatars or email.
+- Keep financial authority with qualified providers and owner-specific commercial records. Introduce billing for real products only after verified entitlement, reconciliation, privacy and support contracts. No custom payment processor, internal stored-value wallet, speculative payout infrastructure or separate PIN authentication authority. Creator payouts and social/community features require independent use cases, legal/operational readiness and explicit scope decisions.
+- Publish security, privacy, support, accessibility and operational information only when its claims and destinations are verified. A future public Trust Center should project actual evidence and owner-approved policies from the existing Web authority, not imply certification, service levels, compliance, retention, or disclosure channels that are not established. Production identity origins and recovery must be deliberately qualified before production passkeys.
+
+This direction does not authorize production onboarding, sensitive account operations, public policy publication, paid infrastructure, financial connections or changes to the existing release gates.
+
 ## Authority map is intentionally open-ended
 
 The following are examples of current system boundaries, not a fixed list of departments or a new registry:
