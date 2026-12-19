@@ -2,7 +2,7 @@
 
 Status: operator-approved architectural direction, 2026-12-01. This program orders work and sets acceptance criteria; it does not certify implementations or authorize new grants, spending or destructive actions.
 
-Read [Constitution](CONSTITUTION.md), [ADR 001](ADR-001-platform-capabilities.md), [Discovery pilot](ECOSYSTEM-DISCOVERY-PILOT.md), and [Modular evolution](MODULAR-EVOLUTION.md). This is the platform release track of the existing modular program, not a replacement architecture or another task registry. Live coordination: [organization issue #2](https://github.com/Superior-MI-Labs/.github/issues/2). Implementation and evidence live in owning repositories.
+Read [Constitution](CONSTITUTION.md), [ADR 001](ADR-001-platform-capabilities.md), [Discovery pilot](ECOSYSTEM-DISCOVERY-PILOT.md), and [Modular evolution](MODULAR-EVOLUTION.md). This is the platform release track of the existing modular program, not a replacement architecture or another task registry. Live coordination: [organization issue #2](https://github.com/Superior-MI-Labs/.github/issues/2). Implementation and evidence live in owning repositories. The [federated resource persistence and Nexus discovery ADR](ADR-002-federated-resource-persistence.md) is a separately gated next-horizon resource track; it does not alter flagship scope, dependencies or release gates.
 
 ## Objective and topology
 

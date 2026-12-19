@@ -2,7 +2,7 @@
 
 Status: proposed design for cross-project review; product direction approved by the operator, implementation and individual API contracts not yet qualified. 2026-11-30.
 
-The [Architectural Constitution](CONSTITUTION.md) establishes the enduring ecosystem principles. This ADR remains the implementation-specific platform design. The [first discovery pilot](ECOSYSTEM-DISCOVERY-PILOT.md) develops shared references through real integrations rather than a new universal runtime.
+The [Architectural Constitution](CONSTITUTION.md) establishes the enduring ecosystem principles. This ADR remains the implementation-specific platform design. The [first discovery pilot](ECOSYSTEM-DISCOVERY-PILOT.md) develops shared references through real integrations rather than a new universal runtime. The [federated resource persistence and Nexus discovery ADR](ADR-002-federated-resource-persistence.md) extends this design for eligible file workflows and later owner-reviewed discovery without changing existing access or release gates.
 
 ## Goals and non-goals
 
