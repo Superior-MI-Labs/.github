@@ -57,6 +57,58 @@ Before work, read owner onboarding and live head, open work and upstream contrac
 
 If a workstream is blocked, examine another independent approved slice or perform architecture/quality critique; do not invent features to stay busy. Record the next useful action, including when the best decision is to do nothing.
 
+## Continuous design assessment and improvement
+
+Operator-approved practice, recorded 2026-12-18. Superior MI should continuously learn where quality is lacking and make those gaps legible to the operator. An assessment is an evidence-backed engineering judgment and improvement aid, not a certification, a performance promise, authorization to expand access, or an additional task database. Record actual ratings in the relevant owner assessment, issue, PR, or qualification record; use issue #2 for shared dependencies. Do not invent a dashboard backend to store scores before a real need is demonstrated.
+
+### Assessment dimensions
+
+Start with a small consistent set; select applicable dimensions and add product-specific ones where necessary. Do not force a single numerical aggregate across different products or score an intentionally out-of-scope feature.
+
+| Dimension | What to examine |
+| --- | --- |
+| Functional correctness and completeness | User journeys, intended capability, error states, data integrity and actual acceptance evidence. |
+| Architecture and maintainability | Authority boundaries, stable contracts, reuse, dependency complexity, readability, duplication, migration and reversibility. |
+| Ecosystem interoperability | Useful qualified shared operations and references, independent product access, identity consistency, explicit scope, compatible consumers, failure/recovery and honest connection states. More permissions or integrations alone never raise this score. |
+| User experience and visual quality | Navigability, interaction friction, useful feedback, accessibility, layout at relevant viewports, coherent appearance and thoughtful details; inspect rendered surfaces and state changes, not just source. |
+| Reliability and recovery | Interruption, unavailable dependencies, concurrency, cancellation, restart, recovery and truthful outcome under failure. |
+| Security, privacy and trust | Applicable owner authorization, minimized data, isolation, user visibility, reviewed scope, safe defaults, revocation and independently verified negative tests. Critical failures block relevant release regardless of other scores. |
+| Performance and resource stewardship | Measured response/load, capacity, storage, cost, maintainability and use of existing infrastructure; distinguish measurements from assumptions. |
+| Qualification and release readiness | Test relevance and coverage, exact revisions, representative real environment, artifact integrity, release gates, deployment and operational evidence. |
+| Documentation and continuity | Accurate onboarding, operator instructions, meaningful evidence, known limitations, owner handoffs and support/recovery information. |
+
+Use domain-specific dimensions for actual requirements (e.g., accessibility, asset interoperability, data provenance, education, or financial reconciliation) only with adequate expertise/evidence and applicable owner gates. Preserve the constitution, owner authority and requirement provenance.
+
+### Rating rubric and evidence
+
+Use an ordinal 0-10 scale for a specifically scoped dimension, not percentages, marketing claims or a weighted compliance score. Half-points are optional only when a clear explanation distinguishes the evidence. Label **not assessed** rather than assigning zero to unknown or unverified work; label **not applicable** with rationale for intentionally absent dimensions.
+
+| Score | Evidence anchor |
+| --- | --- |
+| 0-2 | Intended capability absent or demonstrably broken; no dependable usable path for assessed scope. |
+| 3-4 | Partial/prototype behavior or limited independent/fixture evidence. Important integration, user-journey or quality gaps remain. |
+| 5-6 | Working core with repeatable evidence, but meaningful scoped limitations, incomplete recovery, integration or UX qualification. |
+| 7-8 | Professional, reliable in the assessed scope; representative real-use and negative/failure tests pass, correct ownership and recovery documented, material gaps resolved or explicitly bounded. |
+| 9-10 | Sustained, measured maturity across supported scenarios with strong independent evidence, operational experience and ongoing maintenance. Exceptional, not an aspirational default. |
+
+Record each assessment with: owner and dimension; exact scope, revision/date and environment; observed result and score; confidence (low/medium/high) and why; evidence links; material gaps; target criteria; recommended next action and any blockers. Separate observed implementation, synthetic fixture, actual installed usage, live deployment and unsupported assumptions. A visual review that could not render a surface is unassessed; an actual user report is evidence of that observed scenario, not a full independent test. Never average away a material security, operational or release blocker.
+
+**Improvement requests:** The operator can say "raise Ecosystem interoperability from 4/10 to 8+" and the agent should reopen the relevant assessment, verify its current evidence, decompose the gap into owner-approved criteria, compare alternatives, select the highest-impact cohesive slices, implement and qualify within existing authorization, then reassess from new evidence. Do not assume older scores are current. Record before/after findings and unresolved items; do not increase a rating merely because work was performed or lower it because a proposed feature was appropriately rejected. Keep the operator informed of any material scope, cost, security or product tradeoff. A target is direction, not a promise of an exact numerical outcome.
+
+### Proportionate reasoning and design review
+
+Adjust depth to complexity, uncertainty, reversibility and impact, not the size of the prompt or the desire to appear productive. For a known routine change, use the existing contract, focused checks, review and batch. For cross-owner architecture, new product behavior, substantial UI, or ambiguous requirements, spend additional thought on the use case, existing owners, at least two reasonable approaches, edge cases, integration reuse and actual validation. For security, financial, private data, permissions, identity, operational or irreversible decisions, use the applicable stronger review, reliable evidence and explicit gates. Reconsider when tests contradict an assumption; stop or reduce scope when evidence is insufficient. Do not repeat onboarding/audits for unrelated systems, spend compute on unnecessary ceremony, or claim a particular model/reasoning setting was changed if it was not. Prefer local repeatable tests before costly or user-mediated tests, retain negative results, and use the appropriate independent release qualification. Conserve resources without skipping required checks.
+
+### Integration review: capability parity with user sovereignty
+
+When working on any product, ask whether existing qualified owners expose useful purpose-specific operations that could improve another product. Explore integration where the user benefit is real; prefer shared semantic contracts, references and validated first-party application operations over duplicated logic, forced synchronization, or automation that imitates every UI interaction. Human and AI interfaces should use appropriate owner-defined operations with truthful results and clearly scoped access, preserving independent use. A useful integration must earn its place by evidence of value, necessary and minimal data, stable ownership, lifecycle/failure handling, support cost and verified safety; a technically possible connection is not automatically a product requirement. Sign-in, membership, discovery, connection, permission and action authority are different.
+
+A future convenience preset such as **Enable recommended features** can preview and enable reversible, non-sensitive preferences or explicitly local utilities that require no new permissions. It must list changes and support review, undo and individual controls. Do not provide a blanket "enable all access" control, combine distinct consent decisions behind a warning, silently add browser/OS permissions, expose account credentials or grant AI administrative, unrestricted computer, shell, screen, browser or connected-account authority. A disclaimer is not a security boundary, consent cannot substitute for appropriate scope, and disabled/unqualified capabilities remain unavailable. Retain user-controlled normal navigation and narrow purpose-specific first-party functions. No access, deployment, credential, infrastructure or cost changes are authorized by this practice.
+
+### Adoption and sequencing
+
+Use the assessment practice during routine owner reviews now; do not start an ecosystem-wide scoring exercise while the flagship release's identity, recovery, interoperability or distribution goals are unfinished. After the [platform release program](PLATFORM-RELEASE-PROGRAM.md)'s applicable flagship acceptance gates have been reached and the operator selects the next review, perform a baseline portfolio assessment across the current system ownership map. Use representative evidence, record unknowns and app-specific scopes, identify shared bottlenecks, then select priority dimensions with the operator. Work in coherent owner batches and repeat assessments when the evidence materially changes. Other independent approved projects can continue. No new global score service, extra product roadmap, automated privilege expansion or broad audit bureaucracy.
+
 ## First owner packets
 
 - Atlas: characterize the three large controllers/resolver and their contracts; compare targeted extraction with leaving code intact. Preserve the current integrated Builder, public catalog and local My Bag. Use existing tests and public consumer evidence; no UI redesign, schema migration or new repository required.
