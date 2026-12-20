@@ -9,6 +9,29 @@ Status: repository engineering guidance, 2026-12-20. Applies to coding work in S
 - Use more specific instructions in a subtree only when its real conventions or qualification differ. Locate applicable local instructions before editing. When clients disagree or context is missing, explicitly read the owner files. Treat instruction files as guidance, not sandbox, grant or CI enforcement.
 - Maintain the current roadmap and evidence in the owning repository; Agent Continuity remains our private orientation and handoff authority, not another project ledger. Reconcile live revisions rather than relying on prior chats. Never publish private context or private repository inventory into public repositories.
 
+## Context budget and progressive disclosure
+
+Do not preload the organization or all linked documents for an ordinary repository task. Load the smallest relevant context, then expand for evidence or a required gate.
+
+| Layer | Load when | Content |
+| --- | --- | --- |
+| Start | Every task | Applicable AGENTS.md, user goal, branch/head, working state. |
+| Task | Before editing | Owning source/tests and relevant contract/checkpoint sections; check overlapping work. |
+| Integration | A boundary changes | Affected owner contracts, pins, security and qualification requirements. |
+| Reference | Needed for a decision | ADRs, specialist skills, detailed workflows, historical evidence. |
+| Ecosystem | Explicit cross-project work | Private source index, selected project capsules and live owners; no unrelated social/private state. |
+
+1. Locate the owner and relevant code/tests via search and targeted reads.
+2. Read additional sections only to resolve a material uncertainty or applicable gate; don't recursively follow every link.
+3. Work and verify using owner commands; retrieve diagnostic excerpts instead of full logs or generated assets.
+4. Save a compact resume checkpoint: intent, exact revision, decisions, evidence, blocker and next action. Refresh only relevant live facts on resume.
+
+**Adoption targets, not hard limits:** root AGENTS.md near 2,000 characters; review above 4,000. Current checkpoint near 4,000; task handoff near 2,000. Routine startup guidance ideally at most 8,000 characters, excluding task/source/test data. Complex or sensitive work expands as needed. Character counts approximate rather than measure tokens. Never cut an applicable invariant or qualification gate for size.
+
+Use existing owner documents: a concise entrypoint with task-to-section links; current status with pointers/deltas; historical detail in retained evidence/history. Remove duplicated instructions after checking authority. Keep adapter imports and optional skills thin. No new global context database.
+
+Evaluate representative routine, feature and cross-owner tasks before/after: documentation characters/reads before first useful edit, actual token use where reported, time to relevant source, owner/gate identification, tests and handoff accuracy. A smaller context that misses a required gate fails. Use existing docs checks; add warnings only if real adoption shows need.
+
 ## Normal development loop
 
 1. **Orient:** identify the exact target branch/revision, current work, applicable instructions, owner, relevant tests and known release gates. Check open PRs and avoid taking overlapping ownership. Use a separate branch/worktree per independent patch; do not discard others' changes.
@@ -49,9 +72,11 @@ For a simple task, say only what changes and how to verify it. For longer tasks,
 
 ## Maintenance and adoption
 
-When repeated agent failures reveal a missing invariant, test, tool, or context link, fix the actual owner and optionally add the smallest durable instruction. Review instruction length and obsolete commands with the normal repository maintenance cadence. Retain existing domain-specific rules and freeze/stop gates; use a reviewed docs-only PR for adoption and do not mix with product code. No policy requires new CI workflows, paid plugins, automatic agent approval or a global task database.
+When repeated agent failures reveal a missing invariant, test, tool, or context link, fix the actual owner and optionally add the smallest durable instruction. Delete or consolidate redundant instruction text after confirming the canonical owner still preserves its meaning. Review instruction length and obsolete commands with the normal repository maintenance cadence. Retain existing domain-specific rules and freeze/stop gates; use a reviewed docs-only PR for adoption and do not mix with product code. No policy requires new CI workflows, paid plugins, automatic agent approval or a global task database.
 
 ## Research references
+
+- Anthropic, [Effective context engineering for AI agents](https://www.anthropic.com/research/effective-context-engineering-for-ai-agents): just-in-time retrieval, compact working context and appropriate detail.
 
 - OpenAI, [Harness engineering: leveraging Codex in an agent-first world](https://openai.com/index/harness-engineering/) and [Rethinking skills and prompts for GPT-6 Astra](https://developers.openai.com/blog/rethinking-skills-and-prompts-for-gpt-6-astra): developer environments, verifiable feedback loops, concise instruction context.
 - OpenAI, [AGENTS.md guidance](https://developers.openai.com/codex/guides/agents-md) and [execution plans](https://developers.openai.com/cookbook/articles/codex_exec_plans): persistent project context and durable plans for complex work.
