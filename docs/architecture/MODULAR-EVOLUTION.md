@@ -140,3 +140,7 @@ This plan evolves through evidence. Changes in direction belong in a scoped ADR 
 ## Platform release track
 
 The [Platform interoperability and release program](PLATFORM-RELEASE-PROGRAM.md) defines the operator-approved Plugin/Extension release milestones, common gateway and contract direction, owner assignments and agent continuation procedure. It supplements this modular program; live status and implementation evidence remain in owner repositories and coordination issue #2.
+
+## Agent-assisted engineering
+
+Follow the [agent-assisted engineering standard](AGENT-CODING.md) for cross-tool coding context, verification and tool selection. It supplements existing ownership, coordination and release gates; it is not a new authorization or task tracker.
